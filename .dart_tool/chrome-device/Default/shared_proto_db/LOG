@@ -1,3 +1,7 @@
-2026/05/22-06:53:46.437 4fcc Reusing MANIFEST C:\Users\Advan\AppData\Local\Temp\flutter_tools.b4fae115\flutter_tools_chrome_device.84b87925\Default\shared_proto_db/MANIFEST-000001
-2026/05/22-06:53:46.438 4fcc Recovering log #3
-2026/05/22-06:53:46.439 4fcc Reusing old log C:\Users\Advan\AppData\Local\Temp\flutter_tools.b4fae115\flutter_tools_chrome_device.84b87925\Default\shared_proto_db/000003.log 
+2026/05/31-10:23:09.275 182c Reusing MANIFEST C:\Users\ASUS\AppData\Local\Temp\flutter_tools.deaf72f5\flutter_tools_chrome_device.7018ca8f\Default\shared_proto_db/MANIFEST-000001
+2026/05/31-10:23:09.276 182c Recovering log #4
+2026/05/31-10:23:09.278 182c Reusing old log C:\Users\ASUS\AppData\Local\Temp\flutter_tools.deaf72f5\flutter_tools_chrome_device.7018ca8f\Default\shared_proto_db/000004.log 
+2026/05/31-10:23:09.279 182c Delete type=0 #3
+2026/05/31-10:23:26.173 1958 Level-0 table #8: started
+2026/05/31-10:23:26.194 1958 Level-0 table #8: 134689 bytes OK
+2026/05/31-10:23:26.201 1958 Delete type=0 #4

@@ -53,6 +53,7 @@ class _LoginScreenState extends State<LoginScreen>
       if (result['success'] == true) {
         final prefs = await SharedPreferences.getInstance();
         await prefs.setString('token', result['token']);
+        await prefs.setString('role', result['user']['role'] ?? '');
         Fluttertoast.showToast(msg: "Login berhasil");
         if (mounted) {
           Navigator.pushReplacement(

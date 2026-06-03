@@ -1,5 +1,4 @@
 import '../models/product.dart';
-import '../models/promo.dart';
 import '../models/transaction_model.dart';
 
 class DummyDataService {
@@ -35,17 +34,6 @@ class DummyDataService {
       total: 498000,
       date: DateTime.now(),
       status: "Selesai",
-    ),
-  ];
-
-  static List<Promo> promos = [
-    Promo(
-      id: "PROMO-001",
-      name: "Diskon Ramadhan",
-      discount: 30,
-      start: DateTime.now(),
-      end: DateTime.now().add(const Duration(days: 10)),
-      status: "pending",
     ),
   ];
 }
